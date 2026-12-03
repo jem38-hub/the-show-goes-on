@@ -6,7 +6,11 @@ layout: page
 
   <div class="col-md-8">
 
-    {% include index/description.html %}
+    <div class="card mb-3">
+    <div class="card-body">
+        {{ content }}
+    </div>
+</div>
     {% comment %}{% include index/carousel.html title="Sample Items" height="300" %}{% endcomment %}
   
   </div>
