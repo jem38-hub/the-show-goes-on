@@ -14,7 +14,7 @@
 # on GitHub Pages it is your github repository's name prefixed with a /
 #baseurl: /collectionbuilder-gh 
 # location of code, the full url to your github repository
-source-code: https://github.com/CollectionBuilder/collectionbuilder-gh
+source-code: https://github.com/jem38-hub/the-show-goes-on
 
 ##########
 # SITE SETTINGS
@@ -25,9 +25,9 @@ title: "The Show Goes On: The Continuing Legacy of 1960s Popular Music"
 tagline: "Celebrating the continuing legacy of 1960s popular music through live performances and concert memorabilia"
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "A digital collection documenting the continuing legacy of 1960s popular music through concert tickets, VIP passes, posters, pamphlets, and setlists from live performances and music events."
+description: "A digital collection exploring the continuing legacy of 1960s popular music through concert tickets, VIP passes, posters, and setlists."
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
-author: CollectionBuilder
+author: "Joseph (Eli) Miller"
 
 ##########
 # COLLECTION SETTINGS
