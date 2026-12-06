@@ -1,7 +1,9 @@
 field,index,display
 title,true,true
 date,true,true
-creator,true,false
+performer,true,false
 description,true,true
-subject,true,true
+event,true,false
+venue,true,false
 location,true,false
+setlist,true,false
