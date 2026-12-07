@@ -1,5 +1,7 @@
 field,display_name
 title,Title
+performer,Performer
 date,Date
 description,Description
-subject,Subjects
+venue,Venue
+location,Location
