@@ -22,9 +22,10 @@ function makeCard(obj) {
     // find images
     var imgSrc, thumbSrc;
     // add images or thumb for objects based on format
-    if (obj.filename && obj.filename.endsWith("al_jardine_2026-07-30_setlist.pdf")) {
-    imgSrc = '{{ "/objects/al_jardine_2026-07-30_setlist_thumb.jpg" | relative_url }}';
-} else if(obj.youtube) {
+    var previewIds = ["tix001", "tix002", "tix003", "tix004", "tix005", "tix006", "tix007", "tix008", "tix009", "tix010", "tix011", "tix012", "vip001", "vip002", "poster001", "poster002", "poster003", "poster004", "poster005", "poster006", "setlist001", "setlist002", "setlist003", "setlist004", "setlist005"];
+    if (previewIds.includes(obj.id)) {
+        imgSrc = '{{ "/objects/" | relative_url }}' + obj.id + "_thumb.jpg";
+    } else if(obj.youtube) {
         imgSrc = 'https://img.youtube.com/vi/' + obj.youtube + '/hqdefault.jpg';
     } else if (obj.format.includes("image")) {
         imgSrc = obj.filename;
